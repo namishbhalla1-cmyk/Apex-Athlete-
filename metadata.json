@@ -1,0 +1,9 @@
+{
+  "name": "Apex Athlete",
+  "description": "Premium sports-tech ecosystem with AI coaching, gamified XP levels, and advanced nutrition scanning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
