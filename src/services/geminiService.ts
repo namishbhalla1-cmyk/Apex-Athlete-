@@ -1,7 +1,8 @@
 import { GoogleGenAI, Type } from "@google/genai";
 
 const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
-
+console.log("FULL ENV:", import.meta.env);
+console.log("API KEY VALUE:", apiKey);
 
 export const geminiService = {
   async analyzeFood(base64Image: string) {
